@@ -11,4 +11,4 @@ A Wiki serve para documentar o que for feito a cada sprint, de forma que seja re
 ## Formato do nome para as páginas da Wiki
 Utilizar `2019-2-Grupo <número do grupo>-Sprint <número da sprint>`
 
-Por exemplo: `2019-2-Grupo 2-Sprint 3`
+Por exemplo: `2020-1-Grupo x-Sprint y`
